@@ -1,0 +1,6 @@
+Customer_ID,Age,Gender,Annual_Income,Spending_Score,Purchase_Frequency,Average_Order_Value,Website_Visits,Product_Category
+CUST-0001,42,Male,67842.14,63.54,9,254.61,14,Fashion
+CUST-0002,33,Female,81245.30,74.02,12,302.44,12,Electronics
+CUST-0003,51,Male,59220.89,48.61,7,203.18,18,Home
+CUST-0004,29,Female,45512.40,39.24,5,144.85,24,Beauty
+CUST-0005,37,Female,90500.77,81.33,14,346.20,9,Electronics
